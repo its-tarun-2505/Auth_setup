@@ -1,0 +1,171 @@
+/* 🔹 Full page wrapper */
+.auth-container {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;            /* remove scroll */
+  
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 🔹 Main card wrapper */
+.auth-wrapper {
+  display: flex;
+  height: 85vh;                /* fixed height so no vertical scroll */
+  width: 90%;
+  max-width: 1200px;
+
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* 🔹 Left side image panel */
+.image-section {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-content {
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  max-width: 350px;
+}
+
+.image-content h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* 🔹 Right side form panel */
+.form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  overflow-y: auto;           /* so form never breaks */
+}
+
+.formCard {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* LOGO */
+.logo {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Titles */
+.title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Error box */
+.error {
+  background: #fee;
+  color: #c33;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border-left: 4px solid #c33;
+  font-size: 0.9rem;
+}
+
+/* Button */
+.submitBtn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(120, 110, 250, 0.35);
+}
+
+.helpText {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.helpText a {
+  color: #667eea;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.helpText a:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Mobile Responsive */
+@media (max-width: 900px) {
+  .auth-wrapper {
+    height: auto;
+    flex-direction: column;
+    width: 95%;
+    max-width: 500px;
+  }
+
+  .image-section {
+    height: 220px;
+    padding: 2rem;
+  }
+
+  .form-section {
+    padding: 2rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-content h2 {
+    font-size: 2rem;
+  }
+}
